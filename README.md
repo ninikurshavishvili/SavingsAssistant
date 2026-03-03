@@ -1,5 +1,6 @@
 ## Introduction
 `AI Savings Assistant`  
+
 Overview
 The AI Savings Assistant is a feature that helps users manage their finances more effectively by providing personalized savings and spending recommendations. It analyzes the user's current balance and suggests a detailed spending plan based on essential categories like transport, housing, groceries, healthcare, and savings. The assistant ensures that users save a recommended percentage of their income while allocating the remaining funds to necessary expenses.
 
