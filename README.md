@@ -36,7 +36,7 @@ UI Cards: Display the response from the backend in a beautiful, card-based UI.
 
 ## Contact  
 
-For any questions, feedback, or contributions, feel free to reach out:  
+
 
 - **Developer:** Nini Kurshavishvili  
 - **Email:** [ninikurshavishvili606@gmail.com](ninikurshavishvili606@gmail.com)  
